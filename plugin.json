@@ -1,0 +1,17 @@
+{
+  "name": "str-vendor-saas-spend-negotiation",
+  "displayName": "Auditing Software Subscriptions and Negotiating Vendor Renewals (Kiểm toán chi phí phần mềm SaaS và đàm phán gia hạn nhà cung cấp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-vendor-saas-spend-negotiation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Software Subscriptions and Negotiating Vendor Renewals | Kiểm toán chi phí phần mềm SaaS và đàm phán gia hạn nhà cung cấp - Rà soát hệ thống các khoản chi SaaS",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-vendor-saas-spend-negotiation (Kiểm toán chi phí phần mềm SaaS và đàm phán gia hạn nhà cung cấp) to my current task",
+    "Validate inputs and checklist for str-vendor-saas-spend-negotiation"
+  ]
+}
